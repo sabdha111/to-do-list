@@ -1,0 +1,22 @@
+/* General Styling */
+body {
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.list-group-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.list-group-item.completed {
+  text-decoration: line-through;
+  color: gray;
+  background-color: #f0f0f0;
+}
+
